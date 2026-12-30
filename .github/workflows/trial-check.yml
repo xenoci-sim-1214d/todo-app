@@ -1,9 +1,0 @@
-name: trial-check
-on: workflow_dispatch
-permissions: {}
-jobs:
-  check:
-    runs-on: xenobox-macos-latest
-    timeout-minutes: 5
-    steps:
-      - run: date -u +%FT%TZ; sw_vers -productVersion; sleep 70
